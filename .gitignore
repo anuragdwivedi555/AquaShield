@@ -1,0 +1,37 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (large files)
+data/raw/
+data/processed/
+data/sample/
+
+# Models (large files)
+models/saved/*.keras
+models/saved/*.h5
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
